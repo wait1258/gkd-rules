@@ -5,7 +5,7 @@
 ## 订阅链接
 
 ```txt
-https://raw.githubusercontent.com/<你的GitHub用户名>/<仓库名>/main/gkd.json5
+https://raw.githubusercontent.com/wait1258/gkd-rules/main/gkd.json5
 ```
 
 GKD → 订阅 → 右下角 `+` → 粘贴链接导入。默认只开启「开屏广告」，其他类别按需开启，不要全部打开。
